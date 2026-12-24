@@ -5,7 +5,7 @@
    ========================================================================== */
 
 const SITE = {
-  name: "Faith Lashae Patrick",          // shown top-left and in the footer
+  name: "Faith LaShae Patrick",          // shown top-left and in the footer
   nav: [                                  // order here = order in the menu
     { label: "Work",    href: "/portfolio/work/" },
     { label: "Notes",   href: "/portfolio/notes/" },
